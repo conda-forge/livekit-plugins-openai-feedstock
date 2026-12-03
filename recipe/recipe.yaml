@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: 1.8.11
+  version: "1.9.1"
 
 package:
   name: livekit-plugins-openai
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/l/livekit-plugins-openai/livekit_plugins_openai-${{ version }}.tar.gz
-    sha256: 836438cf2205574a58ce53ef017764a44be18e4c5b3098abd9e6b99615fedb90
+    sha256: 3f5338c9a374e703271f6141c4084488675662985c7c22b83c2138e0e0257c93
   - url: https://raw.githubusercontent.com/livekit/agents/refs/tags/livekit-agents%40${{ version }}/LICENSE
     sha256: c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
     file_name: LICENSE
